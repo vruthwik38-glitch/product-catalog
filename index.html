@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080923">
+  <meta name="description" content="Shop thoughtfully selected laptops, audio, mobile devices and smart accessories at TECHMART.">
+  <title>TECHMART – Smart Electronics Store</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="TECHMART home">
+        <img src="assets/logo.png" alt="">
+        <span>TECH<span>MART</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#products">All Products</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About Us</a>
+      </nav>
+      <label class="nav-search">
+        <span class="sr-only">Search products</span>
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="search-input" type="search" placeholder="Search products..." autocomplete="off">
+      </label>
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Open shopping cart">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+        <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div>
+          <span class="eyebrow">Technology, thoughtfully chosen</span>
+          <h1>Make room for <span>what's next.</span></h1>
+          <p class="hero-copy">Discover the devices that move your everyday forward. Great tech, honest prices, delivered with care.</p>
+          <a class="button button-light" href="#products">Explore the collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-device"><i class="fa-solid fa-stopwatch"></i></div>
+          <div class="floating-chip chip-one"><i class="fa-solid fa-bolt"></i><span>Power your day</span></div>
+          <div class="floating-chip chip-two"><i class="fa-solid fa-shield-heart"></i><span>Tech you can trust</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container benefits" aria-label="Shopping benefits">
+      <div class="benefit"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i><div><strong>Fast, free delivery</strong><span>On orders above ₹5,000</span></div></div>
+      <div class="benefit"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><div><strong>Quality you can trust</strong><span>Curated and checked for you</span></div></div>
+      <div class="benefit"><i class="fa-solid fa-headset" aria-hidden="true"></i><div><strong>Here to help</strong><span>Friendly support, always</span></div></div>
+    </section>
+
+    <section class="catalogue" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow catalogue-eyebrow">The collection</span><h2>Find your next favourite</h2><p>Good design. Smart features. A little something for every day.</p></div>
+        </div>
+        <div class="catalogue-controls" id="categories">
+          <div class="category-filters" id="category-filters" aria-label="Filter products by category">
+            <button class="filter-chip active" type="button" data-category="All" aria-pressed="true">All products</button>
+            <button class="filter-chip" type="button" data-category="Computers" aria-pressed="false">Computers</button>
+            <button class="filter-chip" type="button" data-category="Mobiles" aria-pressed="false">Mobiles</button>
+            <button class="filter-chip" type="button" data-category="Audio" aria-pressed="false">Audio</button>
+            <button class="filter-chip" type="button" data-category="Wearables" aria-pressed="false">Wearables</button>
+            <button class="filter-chip" type="button" data-category="Accessories" aria-pressed="false">Accessories</button>
+            <button class="filter-chip" type="button" data-category="Cameras" aria-pressed="false">Cameras</button>
+          </div>
+          <label>
+            <span class="sr-only">Sort products</span>
+            <select class="sort-select" id="sort-select">
+              <option value="">Featured</option>
+              <option value="price-ascending">Price: Low to High</option>
+              <option value="price-descending">Price: High to Low</option>
+            </select>
+          </label>
+        </div>
+        <p class="results-line" id="result-count" aria-live="polite">8 products</p>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div class="container about-inner">
+        <div>
+          <span class="eyebrow catalogue-eyebrow">A little about us</span>
+          <h2>Better tech. Better everyday.</h2>
+          <p>TECHMART is your friendly neighbourhood electronics store, bringing together dependable devices and considered essentials. We're here to make finding the right tech feel refreshingly simple.</p>
+        </div>
+        <div class="about-stats" aria-label="Store highlights">
+          <div class="about-stat"><strong>8+</strong><span>Curated picks</span></div>
+          <div class="about-stat"><strong>100%</strong><span>Demo-friendly</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div>
+          <a class="brand footer-brand" href="#home"><img src="assets/logo.png" alt=""><span>TECH<span>MART</span></span></a>
+          <p class="footer-summary">Smart electronics, selected with care. Find your next everyday essential at TECHMART.</p>
+          <div class="social-links" aria-label="Social media">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="#products">Shop all products</a>
+          <a href="#categories">Browse categories</a>
+          <a href="#about">Our story</a>
+        </div>
+        <div class="footer-column">
+          <h3>Get in touch</h3>
+          <p><i class="fa-regular fa-envelope"></i> hello@techmart.example</p>
+          <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fa-solid fa-location-dot"></i> Bengaluru, India</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="current-year">2026</span> TECHMART. Made for curious minds.</span><span>Demo storefront · No real payments are collected</span></div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Your cart <span id="drawer-count">(0 items)</span></h2>
+      <button class="icon-button" id="close-cart" type="button" aria-label="Close shopping cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="drawer-footer">
+      <p class="summary-line"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></p>
+      <p class="summary-line"><span>Delivery</span><strong id="cart-delivery">FREE</strong></p>
+      <p class="delivery-note" id="delivery-note">Free delivery on orders above ₹5,000.</p>
+      <p class="summary-line summary-total"><span>Total</span><strong id="cart-total">₹0</strong></p>
+      <button class="button checkout-button" id="checkout-button" type="button" disabled>Continue to checkout <i class="fa-solid fa-arrow-right"></i></button>
+      <a class="continue-link" id="continue-shopping" href="#products">Continue shopping</a>
+    </div>
+  </aside>
+
+  <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
+    <section class="checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" aria-hidden="true">
+      <div class="modal-header">
+        <div><h2 id="checkout-title">Order preview</h2><p>Take a look before placing your demo order.</p></div>
+        <button class="icon-button" id="close-checkout" type="button" aria-label="Close checkout preview"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="checkout-review">
+        <div class="checkout-items" id="checkout-items"></div>
+        <div class="modal-summary">
+          <p class="demo-note"><i class="fa-solid fa-circle-info"></i><span>This is a demo checkout. No payment details are needed and no real payment will be taken.</span></p>
+          <p class="summary-line"><span>Subtotal</span><strong id="checkout-subtotal">₹0</strong></p>
+          <p class="summary-line"><span>Delivery</span><strong id="checkout-delivery">FREE</strong></p>
+          <p class="summary-line summary-total"><span>Grand total</span><strong id="checkout-total">₹0</strong></p>
+          <button class="button confirm-button" id="confirm-order" type="button">Confirm demo order <i class="fa-solid fa-check"></i></button>
+        </div>
+      </div>
+      <div class="success-state" id="checkout-success" hidden>
+        <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+        <h2>Order placed — demo only!</h2>
+        <p>Thanks for trying TECHMART. Your demo order is confirmed and your cart has been cleared. No payment was collected.</p>
+        <button class="button" id="done-checkout" type="button">Back to shopping</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><i class="fa-solid fa-circle-check"></i><span id="toast-message"></span></div>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
